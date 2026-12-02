@@ -1,0 +1,24 @@
+# Default settings. Copy this file, change values and pass it with:  python -m mmrag --config my.yaml ...
+# Secrets do NOT belong here: the OpenAI key is read from the OPENAI_API_KEY environment variable.
+
+# Local text pipeline
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+chunk_size: 300
+chunk_overlap: 100
+top_k: 3
+relevance_threshold: 0.7        # applied after min-max normalising the candidate scores
+store_dir: artifacts/text_store
+
+# Multimodal pipelines
+summary_chunk_size: 500         # sliding window used before summarising long pages
+summary_chunk_overlap: 400
+text_summary_model: gpt-3.5-turbo
+image_description_model: gpt-4o
+answer_model: gpt-4
+max_completion_tokens: 1024
+context_window_tokens: 8192
+clip_model: openai/clip-vit-base-patch32
+blip_model: Salesforce/blip-image-captioning-base
+image_dir: artifacts/images
+index_dir: artifacts/faiss
+topic: the provided documents   # used in the QA prompt, e.g. "badminton" or "fashion design"

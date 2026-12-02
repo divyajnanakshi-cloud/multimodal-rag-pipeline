@@ -1,0 +1,14 @@
+# Core + local text pipeline (no API key needed)
+numpy>=1.24
+PyYAML>=6.0
+langchain-core>=0.2
+langchain-text-splitters>=0.2
+langchain-community>=0.2
+unstructured[md]>=0.14      # Markdown loading via DirectoryLoader
+PyPDF2>=3.0
+torch>=2.0
+transformers>=4.40
+Pillow>=10.0
+
+# Tests
+pytest>=7.4

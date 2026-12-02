@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+.venv/
+venv/
+build/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data, indexes, models and outputs
+data/
+artifacts/
+images/
+outputs/
+chroma/
+faiss_*/
+*.faiss
+*.index
+*.pkl
+*.npy
+*.pdf
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

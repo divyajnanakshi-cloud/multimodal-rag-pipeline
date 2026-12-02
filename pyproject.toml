@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mmrag"
+version = "0.2.0"
+description = "Retrieval-augmented QA over PDFs and Markdown with text and images (Sentence-Transformers, CLIP, BLIP, FAISS, GPT)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Divya J" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+mmrag = "mmrag.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mmrag*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
